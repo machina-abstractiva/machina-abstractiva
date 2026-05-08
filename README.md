@@ -1,5 +1,5 @@
 # Machina-Abstractiva
-A Machine that thinks.
+Abstracting machine.
 
 In order to launch it from the command line or as a Python subprocess:
 ```bash
